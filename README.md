@@ -30,7 +30,11 @@ Acesse pelo GitHub Pages ou abra o arquivo `index.html` em qualquer navegador.
 
 ## Feito com
 
-HTML, CSS e JavaScript puro, em um único arquivo, sem nenhuma biblioteca.
+HTML, CSS e JavaScript puro, sem nenhuma biblioteca:
+
+- `index.html`: estrutura da página
+- `style.css`: cores, layout e animações
+- `script.js`: interações, contador, jogo e menu
 
 ---
 
